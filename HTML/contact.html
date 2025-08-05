@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SMD College</title>
+
+    <!-- Stylesheets -->
+    <link rel="stylesheet" href="/CSS/Style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="/Images/SMD_logo.jpeg">
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+
+
+    <!-- Meta Tags -->
+    <meta name="author" content="SMD College">
+    <meta name="description" content="Welcome to SMD College - Your gateway to quality education.">
+    <meta name="keywords" content="SMD College, University, Education, Admissions, Courses, Contact">
+</head>
+<body style="background: #e0e4e7 !important;">
+
+    <!-- ================= HEADER SECTION ================= -->
+    <header>
+        <nav style="background-color: #004080 !important;">
+            <!-- Logo Section -->
+            <div class="logo">
+                <a href="index.html"><img src="/Images/SMD_logo.jpeg" alt="SMD College Logo"></a>
+                <h4>
+                    <span>Sri Maata Degree College</span> <br>
+                    Affiliated to Vijayanagara Sri Krishnadevaraya University <br>
+                    Hospete, Vijayanagara
+                </h4>
+            </div>
+
+            <!-- Navigation Menu -->
+            <div class="menu">
+                <a href="index.html">Home</a>
+                <a href="about.html">About</a>
+                <a href="course.html">Academics</a>
+                <a href="Contact.html">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- ================= CONTACT SECTION ================= -->
+    <div class="contact-container">
+        <h2>📞 Contact Us</h2>
+        <p>Get in touch with us for any queries or concerns.</p>  <!-- ✅ Fixed closing tag -->
+
+        <div class="contact-details">
+            <p><i class="fas fa-phone"></i> +91 9480723649</p>
+            <p><i class="fas fa-envelope"></i> smdcollege1112@gmail.com</p>  <!-- ✅ Fixed email -->
+            <p><i class="fas fa-map-marker-alt"></i> Beside Siddipriya Kalyana Mantapa, New Amaravati Hosapete, Dam Road, Hosapete, Karnataka 583201</p>
+        </div>
+    </div>
+
+    <!-- ================= BROCHURE REQUEST FORM ================= -->
+    <div class="contact-container">
+        <h2>📩 Get Your Brochure</h2>
+        <p>Fill out the form below, and we will send the brochure to your email.</p>
+
+        <form id="contactForm">
+            <input type="text" id="name" name="name" placeholder="Your Name" required>
+            <input type="email" id="email" name="email" placeholder="Your Email" required>
+            <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+            <textarea id="userMessage" name="message" placeholder="Your Message (Optional)"></textarea>
+            <button type="submit" class="button">📥 Get Brochure</button>
+        </form>
+        <p id="responseMessage"></p>
+
+        <!-- Pop-up message -->
+        <div id="popupMessage" class="popup" style="display: none;">
+            <p>✅ Brochure sent to your email! Please check your inbox.</p>
+        </div>
+    </div>
+
+    <!-- ================= FOOTER SECTION ================= -->
+    <footer>
+        <div class="footer-content">
+            <!-- College Info -->
+            <div class="footer-section">
+                <h3>Sri Maata Degree College</h3>
+                <p>Affiliated to Vijayanagara Sri Krishnadevaraya University</p>
+                <div class="social-links">
+                    <a href="https://www.facebook.com/profile.php?id=100063968085320&mibextid=LQQJ4d" aria-label="Facebook">
+                        <i class="fab fa-facebook" style="color: #2883fa; font-size: 25px;"></i>
+                    </a>
+                    <a href="https://api.whatsapp.com/send?phone=919480723649" aria-label="WhatsApp">
+                        <i class="fab fa-whatsapp" style="color:#25D366; font-size: 25px;"></i>
+                    </a>
+                    <a href="https://www.instagram.com/smd_universe" aria-label="Instagram">
+                        <i class="fab fa-instagram" style="background: linear-gradient(90deg, #d46c0a, #df5e23); background-clip: text; -webkit-text-fill-color: transparent; font-size: 25px;"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links -->
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="Course.html">Academics</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="Contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Address -->
+            <div class="footer-section">
+                <h3>Campus Address</h3>
+                <p><a href="https://maps.app.goo.gl/7jviBSdWYa9SFzHq6">Besides Siddipriya Kalyana Mantapa, New Amaravati Hosapete, Dam Road, Hosapete, Karnataka 583201</a></p>
+            </div>
+
+            <!-- Enquiry -->
+            <div class="footer-section">
+                <h3>Enquiry</h3>
+                <p>
+                    For any queries, please feel free to contact us. <br>
+                    <i class="fas fa-envelope"> </i><a href="mailto:smdcollege1112@gmail.com">smdcollege1112@gmail.com</a><br>
+                    <i class="fas fa-phone"></i>
+                    <a href="tel:+919480723649">+91 9480723649</a>
+                </p>
+            </div>
+        </div>
+
+        <div class="copyright">
+            © Designed and Developed by SMD Student's Team("Gourav R").
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="/JS/email.js"></script>
+
+</body>  
+</html>
