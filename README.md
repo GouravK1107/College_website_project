@@ -8,6 +8,10 @@ A static, responsive college website built with pure HTML, CSS, and JavaScript �
 
 ---
 
+> 🎓 **Project Type: Learning**
+>
+> This project is built for learning purposes. I created it to understand and practice new concepts, tools, and technologies. The code may not follow production-level standards, and it's a work in progress as I keep exploring and improving.
+
 ## 📝 About
 
 This was my **first-ever project** — a full college website built from scratch during my early days of learning web development. It was originally designed to be used as the official website for my college, showcasing information such as courses, departments, faculty, and campus details. While the college ultimately didn't adopt it, this project marks the starting point of my journey into web and software development.
